@@ -156,7 +156,7 @@ const receitas = [
     tempo: "25 min",
     rendimento: "4 unidades",
     dificuldade: "Fácil",
-    youtubeId: "mFql_NoOmwE",
+    youtubeId: "WTId9SgD3FI",
     ingredientes: [
       "BASE: 200g de biscoito maisena triturado",
       "BASE: 80g de manteiga derretida",
@@ -216,7 +216,7 @@ const receitas = [
     tempo: "35 min",
     rendimento: "4 unidades",
     dificuldade: "Médio",
-    youtubeId: "W2NEY5zf9es",
+    youtubeId: "uLT2jwb3XQI",
     ingredientes: [
       "BASE VERMELHA: 200g de biscoito maisena triturado",
       "BASE VERMELHA: 80g de manteiga derretida",
