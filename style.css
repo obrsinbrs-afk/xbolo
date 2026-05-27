@@ -217,24 +217,87 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 2rem;
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.15);
 }
 
 .card-thumb-inner {
   position: absolute; inset: 0;
-  opacity: 1;
+  background-image:
+    radial-gradient(circle at 72% 22%, rgba(255,255,255,.22) 0%, transparent 52%),
+    radial-gradient(circle at 18% 78%, rgba(255,255,255,.07) 0%, transparent 38%);
 }
 
-.card-emoji-wrap {
-  position: relative; z-index: 1;
-  filter: drop-shadow(0 2px 6px rgba(0,0,0,.5));
-  transition: transform .2s ease;
+/* ===== X-BOLO MOCKUP ===== */
+.xb-mock {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,.55));
+  transition: transform .22s ease;
 }
 
-.card-item:hover .card-emoji-wrap { transform: scale(1.1); }
+.card-item:hover .xb-mock { transform: scale(1.1) translateY(-2px); }
+
+.xb-bun-top {
+  width: 46px;
+  height: 20px;
+  background: linear-gradient(175deg, #fce080 0%, #e8b840 52%, #c98820 100%);
+  border-radius: 23px 23px 4px 4px;
+  position: relative;
+  box-shadow: inset 0 -3px 6px rgba(120,55,0,.22);
+}
+
+.xb-bun-top::before {
+  content: '';
+  position: absolute;
+  top: 3px; left: 9px; width: 28px; height: 7px;
+  background: rgba(255,255,255,.32);
+  border-radius: 50%;
+  filter: blur(1.5px);
+}
+
+.xb-bun-top::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 50%; transform: translateX(-50%);
+  width: 5px; height: 5px;
+  background: rgba(175,100,18,.8);
+  border-radius: 50%;
+  box-shadow: -10px 0 0 rgba(175,100,18,.7), 10px 0 0 rgba(175,100,18,.7);
+}
+
+.xb-fill {
+  width: 46px;
+  height: 10px;
+  border-radius: 2px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.35);
+}
+
+.xb-bun-bot {
+  width: 46px;
+  height: 11px;
+  background: linear-gradient(175deg, #e8c048 0%, #c98820 100%);
+  border-radius: 3px 3px 20px 20px;
+  box-shadow: inset 0 -2px 5px rgba(120,55,0,.2);
+}
+
+/* ===== FILL POR SABOR ===== */
+.th1  .xb-fill { background: linear-gradient(90deg,#5a1e06,#8c3c18); }
+.th2  .xb-fill { background: linear-gradient(90deg,#276020,#4aaa3a); }
+.th3  .xb-fill { background: linear-gradient(90deg,#e03060,#f898b0); }
+.th4  .xb-fill { background: linear-gradient(90deg,#3c1800,#6c3010); }
+.th5  .xb-fill { background: linear-gradient(90deg,#e8e0d0,#ffffff); }
+.th6  .xb-fill { background: linear-gradient(90deg,#c07020,#e8aa3a); }
+.th7  .xb-fill { background: linear-gradient(90deg,#c0a000,#e8d040); }
+.th8  .xb-fill { background: linear-gradient(90deg,#880010,#cc1828); }
+.th9  .xb-fill { background: linear-gradient(90deg,#885820,#c09030); }
+.th10 .xb-fill { background: linear-gradient(90deg,#186040,#2a9062); }
 
 /* info */
 .card-info { flex: 1; min-width: 0; }
@@ -289,16 +352,16 @@ body {
 }
 
 /* ===== THUMB COLORS ===== */
-.th1  { background: linear-gradient(145deg,#3d1a08,#6b2d10); }
-.th2  { background: linear-gradient(145deg,#0d2b0d,#1e5c1e); }
-.th3  { background: linear-gradient(145deg,#3d0a10,#7a1a24); }
-.th4  { background: linear-gradient(145deg,#2a1500,#5c3000); }
-.th5  { background: linear-gradient(145deg,#0d0d2e,#1a1a5c); }
-.th6  { background: linear-gradient(145deg,#3d2000,#7a4000); }
-.th7  { background: linear-gradient(145deg,#1a2e00,#3d5c00); }
-.th8  { background: linear-gradient(145deg,#3d0000,#7a0010); }
-.th9  { background: linear-gradient(145deg,#2e1a00,#6b3d00); }
-.th10 { background: linear-gradient(145deg,#0a1e14,#1a5c3d); }
+.th1  { background: radial-gradient(ellipse at 65% 28%, #7a2c10 0%, #3a0e04 100%); }
+.th2  { background: radial-gradient(ellipse at 65% 28%, #266822 0%, #0a2c0c 100%); }
+.th3  { background: radial-gradient(ellipse at 65% 28%, #8c1826 0%, #3d080e 100%); }
+.th4  { background: radial-gradient(ellipse at 65% 28%, #5c2800 0%, #2a1000 100%); }
+.th5  { background: radial-gradient(ellipse at 65% 28%, #1c1c7c 0%, #08082e 100%); }
+.th6  { background: radial-gradient(ellipse at 65% 28%, #8c4400 0%, #3c1c00 100%); }
+.th7  { background: radial-gradient(ellipse at 65% 28%, #3c5c00 0%, #182600 100%); }
+.th8  { background: radial-gradient(ellipse at 65% 28%, #8c0010 0%, #380006 100%); }
+.th9  { background: radial-gradient(ellipse at 65% 28%, #6a3c00 0%, #2c1600 100%); }
+.th10 { background: radial-gradient(ellipse at 65% 28%, #186040 0%, #061c10 100%); }
 
 /* ===== FOOTER HOME ===== */
 .home-footer {

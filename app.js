@@ -20,7 +20,11 @@ function renderLista() {
 
       <div class="card-thumb th${r.id}">
         <div class="card-thumb-inner"></div>
-        <span class="card-emoji-wrap" aria-hidden="true">${r.emoji}</span>
+        <div class="xb-mock" aria-hidden="true">
+          <div class="xb-bun-top"></div>
+          <div class="xb-fill"></div>
+          <div class="xb-bun-bot"></div>
+        </div>
       </div>
 
       <div class="card-info">
